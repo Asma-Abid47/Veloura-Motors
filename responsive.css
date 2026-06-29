@@ -25,7 +25,63 @@
   .section-head{padding:0 24px;margin-bottom:44px;}
   .featured__grid, .categories__grid, .limited__grid, .arrivals__track{padding:0 24px;}
   .categories__grid{grid-template-columns:repeat(2,1fr);}
-  .footer__top{grid-template-columns:1fr 1fr;padding:0 24px;}
+  .footer__top{grid-template-columns:1fr 1fr;padding:0 24px;}/* ===== Mobile Cart Fix ===== */
+
+.cart-row{
+    display:grid;
+    grid-template-columns:110px 1fr;
+    gap:16px;
+    align-items:start;
+    padding:20px 0;
+}
+
+.cart-row__img{
+    width:110px;
+}
+
+.cart-row__img img{
+    width:110px;
+    height:110px;
+    object-fit:cover;
+    border-radius:12px;
+    display:block;
+}
+
+.cart-row__name{
+    font-size:22px;
+    line-height:1.3;
+    word-break:break-word;
+    margin-bottom:8px;
+}
+
+.cart-row__meta{
+    font-size:16px;
+    margin-bottom:8px;
+}
+
+.cart-row__remove{
+    display:inline-block;
+    margin-bottom:16px;
+}
+
+.qty-stepper{
+    width:130px;
+    margin-top:10px;
+}
+
+.qty-stepper button{
+    width:38px;
+    height:38px;
+}
+
+.qty-stepper span{
+    min-width:36px;
+    text-align:center;
+}
+
+.cart-row > div:nth-child(2){
+    min-width:0;
+}
 }
 
 /* ============ MOBILE ============ */

@@ -19,7 +19,7 @@ const CARS = [
   { id:"rolls-royce-spectre", brand:"Rolls-Royce", name:"Spectre", category:"electric-cars",
     price:420000, hp:577, topSpeed:155, accel:"4.5", year:2025, transmission:"Automatic", fuel:"Electric", drive:"AWD", seats:4,
     tag:"Electric", rating:4.8,
-    image:"https://images.unsplash.com/photo-1631295868223-63265b40d9e4?q=80&w=1000&auto=format&fit=crop",
+    image:"images/RRSPECTRE.jpg",
     gallery:["https://images.unsplash.com/photo-1631295868223-63265b40d9e4?q=80&w=1400&auto=format&fit=crop","https://images.unsplash.com/photo-1617469767053-d3b523a0b982?q=80&w=1400&auto=format&fit=crop"],
     desc:"Rolls-Royce's first fully electric grand tourer — silent, instantaneous, and finished to the marque's uncompromising standard." },
 
